@@ -1,0 +1,20 @@
+{
+    "name": "flyokai/service-data",
+    "description": "Flyokai service data common library",
+    "require": {
+	    "flyokai/data-mate": "dev-dev@dev",
+        "flyokai/amp-channel-dispatcher": "^1||dev-main"
+    },
+    "minimum-stability": "dev",
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "src/functions.php"
+        ],
+        "psr-4": {
+            "Flyokai\\ServiceData\\": "src/"
+        }
+    }
+}
