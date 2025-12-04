@@ -1,10 +1,10 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Response;
+namespace Flyokai\ServiceData\Response;
 
-class AccessGranted implements \Flyokai\AmpChannelDispatcher\Response
+class AccessGranted implements \Wtsergo\AmpChannelDispatcher\Response
 {
-    use \Flyokai\AmpChannelDispatcher\Helper\ResponseTrait;
+    use \Wtsergo\AmpChannelDispatcher\Helper\ResponseTrait;
 
     public function __construct(
         public readonly int $requestId,

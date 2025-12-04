@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Request;
+namespace Flyokai\ServiceData\Request;
 
 interface LicWiseRequest
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Request;
+namespace Flyokai\ServiceData\Request;
 
-class AccessToken implements \Flyokai\AmpChannelDispatcher\Request
+class AccessToken implements \Wtsergo\AmpChannelDispatcher\Request
 {
-    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         public readonly string $token,

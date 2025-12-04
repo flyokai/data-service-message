@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Helper;
+namespace Flyokai\ServiceData\Helper;
 
 class Locale
 {

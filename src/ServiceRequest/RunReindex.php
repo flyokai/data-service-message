@@ -1,9 +1,9 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\ServiceRequest;
+namespace Flyokai\ServiceData\ServiceRequest;
 
-use Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
-use Flyokai\AmpChannelDispatcher\Request;
+use Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
+use Wtsergo\AmpChannelDispatcher\Request;
 
 class RunReindex implements Request
 {

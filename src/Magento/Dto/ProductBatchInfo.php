@@ -1,9 +1,9 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Magento\Dto;
+namespace Flyokai\ServiceData\Magento\Dto;
 
 use Flyokai\MagentoDto\ResolvedSkus;
-use Flyokai\LaminasDbBulkUpdate\SelectCondition;
+use Wtsergo\LaminasDbBulkUpdate\SelectCondition;
 
 class ProductBatchInfo
 {

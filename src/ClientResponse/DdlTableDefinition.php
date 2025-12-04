@@ -1,12 +1,12 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\ClientResponse;
+namespace Flyokai\ServiceData\ClientResponse;
 
 use Flyokai\DataMate\Dto\DdlTableJar;
 
-class DdlTableDefinition implements \Flyokai\AmpChannelDispatcher\Response
+class DdlTableDefinition implements \Wtsergo\AmpChannelDispatcher\Response
 {
-    use \Flyokai\AmpChannelDispatcher\Helper\ResponseTrait;
+    use \Wtsergo\AmpChannelDispatcher\Helper\ResponseTrait;
 
     public function __construct(
         public readonly DdlTableJar $tableJar,

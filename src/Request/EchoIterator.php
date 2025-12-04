@@ -1,10 +1,10 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Request;
+namespace Flyokai\ServiceData\Request;
 
-class EchoIterator implements \Flyokai\AmpChannelDispatcher\Request
+class EchoIterator implements \Wtsergo\AmpChannelDispatcher\Request
 {
-    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         public readonly int $iteratorId,

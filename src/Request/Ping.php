@@ -1,10 +1,10 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\Request;
+namespace Flyokai\ServiceData\Request;
 
-class Ping implements \Flyokai\AmpChannelDispatcher\Request
+class Ping implements \Wtsergo\AmpChannelDispatcher\Request
 {
-    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         private ?int $id=null,

@@ -1,10 +1,10 @@
 <?php
 
-namespace Flyokai\DataServiceMessage\ServiceRequest;
+namespace Flyokai\ServiceData\ServiceRequest;
 
-class DdlTableDefinition implements \Flyokai\AmpChannelDispatcher\Request
+class DdlTableDefinition implements \Wtsergo\AmpChannelDispatcher\Request
 {
-    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         public readonly array $tableNames,
