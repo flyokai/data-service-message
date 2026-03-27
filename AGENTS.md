@@ -1,12 +1,10 @@
-# flyokai/data-service-message
-
-> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+# flyokai/service-data
 
 Inter-service DTO definitions for request/response messaging over async channels.
 
 ## Key Abstractions
 
-### Request Classes (implement `Flyokai\AmpChannelDispatcher\Request`)
+### Request Classes (implement `Wtsergo\AmpChannelDispatcher\Request`)
 | Class | Purpose | Properties |
 |-------|---------|-----------|
 | `Request\Ping` | Health check | id only |
@@ -15,7 +13,7 @@ Inter-service DTO definitions for request/response messaging over async channels
 | `ServiceRequest\DdlTableDefinition` | Request table schema | `tableNames: array` |
 | `ServiceRequest\RunReindex` | Trigger reindexing | `updateIds: array<int>`, `indexerIds: ?array` |
 
-### Response Classes (implement `Flyokai\AmpChannelDispatcher\Response`)
+### Response Classes (implement `Wtsergo\AmpChannelDispatcher\Response`)
 | Class | Purpose | Properties |
 |-------|---------|-----------|
 | `Response\Pong` | Ping response | `requestId: int` |
@@ -48,4 +46,4 @@ Client Code → ServiceData\Request\* → AmpChannelDispatcher → Data-Service 
 
 ## Dependencies
 - `flyokai/data-mate` (DTO infrastructure)
-- `flyokai/amp-channel-dispatcher` (async messaging)
+- `wtsergo/amp-channel-dispatcher` (async messaging)
