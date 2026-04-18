@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\Magento\Dto;
+namespace Flyokai\DataServiceMessage\Magento\Dto;
 
 use Flyokai\MagentoDto\ResolvedSkus;
 use Wtsergo\LaminasDbBulkUpdate\SelectCondition;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\ServiceRequest;
+namespace Flyokai\DataServiceMessage\ServiceRequest;
 
 class DdlTableDefinition implements \Wtsergo\AmpChannelDispatcher\Request
 {
