@@ -1,3 +1,3 @@
 <?php
 
-namespace Flyokai\ServiceData;
+namespace Flyokai\DataServiceMessage;

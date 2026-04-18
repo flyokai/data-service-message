@@ -1,4 +1,4 @@
-# flyokai/service-data
+# flyokai/data-service-message
 
 Inter-service DTO definitions for request/response messaging over async channels.
 

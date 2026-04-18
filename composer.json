@@ -1,6 +1,6 @@
 {
-    "name": "flyokai/service-data",
-    "description": "Flyokai service data common library",
+    "name": "flyokai/data-service-message",
+    "description": "Flyokai data-service message common library",
     "require": {
 	    "flyokai/data-mate": "dev-dev@dev",
         "flyokai/amp-channel-dispatcher": "^1||dev-main"
@@ -14,7 +14,7 @@
             "src/functions.php"
         ],
         "psr-4": {
-            "Flyokai\\ServiceData\\": "src/"
+            "Flyokai\\DataServiceMessage\\": "src/"
         }
     }
 }

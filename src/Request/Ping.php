@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\Request;
+namespace Flyokai\DataServiceMessage\Request;
 
 class Ping implements \Flyokai\AmpChannelDispatcher\Request
 {
