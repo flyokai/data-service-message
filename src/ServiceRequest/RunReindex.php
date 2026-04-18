@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\ServiceRequest;
+namespace Flyokai\DataServiceMessage\ServiceRequest;
 
 use Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
 use Wtsergo\AmpChannelDispatcher\Request;

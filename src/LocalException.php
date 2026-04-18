@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData;
+namespace Flyokai\DataServiceMessage;
 
 class LocalException extends \Exception
 {

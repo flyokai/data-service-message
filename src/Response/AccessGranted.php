@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\Response;
+namespace Flyokai\DataServiceMessage\Response;
 
 class AccessGranted implements \Wtsergo\AmpChannelDispatcher\Response
 {

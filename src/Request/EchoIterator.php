@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\Request;
+namespace Flyokai\DataServiceMessage\Request;
 
 class EchoIterator implements \Wtsergo\AmpChannelDispatcher\Request
 {

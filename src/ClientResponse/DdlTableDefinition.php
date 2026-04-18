@@ -1,6 +1,6 @@
 <?php
 
-namespace Flyokai\ServiceData\ClientResponse;
+namespace Flyokai\DataServiceMessage\ClientResponse;
 
 use Flyokai\DataMate\Dto\DdlTableJar;
 
