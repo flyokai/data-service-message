@@ -2,7 +2,7 @@
 
 namespace Flyokai\DataServiceMessage\Magento\Dto;
 
-use Wtsergo\LaminasDbBulkUpdate\SelectCondition;
+use Flyokai\LaminasDbBulkUpdate\SelectCondition;
 
 class BatchInfo
 {

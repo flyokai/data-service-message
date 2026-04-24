@@ -3,7 +3,7 @@
 namespace Flyokai\DataServiceMessage\Magento\Dto;
 
 use Flyokai\MagentoDto\ResolvedSkus;
-use Wtsergo\LaminasDbBulkUpdate\SelectCondition;
+use Flyokai\LaminasDbBulkUpdate\SelectCondition;
 
 class ProductBatchInfo
 {

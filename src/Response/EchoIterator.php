@@ -2,9 +2,9 @@
 
 namespace Flyokai\DataServiceMessage\Response;
 
-class EchoIterator implements \Wtsergo\AmpChannelDispatcher\Response
+class EchoIterator implements \Flyokai\AmpChannelDispatcher\Response
 {
-    use \Wtsergo\AmpChannelDispatcher\Helper\ResponseTrait;
+    use \Flyokai\AmpChannelDispatcher\Helper\ResponseTrait;
 
     public function __construct(
         public readonly int $iteratorId,
