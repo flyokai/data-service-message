@@ -2,9 +2,9 @@
 
 namespace Flyokai\DataServiceMessage\Request;
 
-class EchoIterator implements \Wtsergo\AmpChannelDispatcher\Request
+class EchoIterator implements \Flyokai\AmpChannelDispatcher\Request
 {
-    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         public readonly int $iteratorId,

@@ -2,9 +2,9 @@
 
 namespace Flyokai\DataServiceMessage\ServiceRequest;
 
-class DdlTableDefinition implements \Wtsergo\AmpChannelDispatcher\Request
+class DdlTableDefinition implements \Flyokai\AmpChannelDispatcher\Request
 {
-    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         public readonly array $tableNames,

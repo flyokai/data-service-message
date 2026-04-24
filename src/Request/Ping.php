@@ -2,9 +2,9 @@
 
 namespace Flyokai\DataServiceMessage\Request;
 
-class Ping implements \Wtsergo\AmpChannelDispatcher\Request
+class Ping implements \Flyokai\AmpChannelDispatcher\Request
 {
-    use \Wtsergo\AmpChannelDispatcher\Helper\RequestTrait;
+    use \Flyokai\AmpChannelDispatcher\Helper\RequestTrait;
 
     public function __construct(
         private ?int $id=null,

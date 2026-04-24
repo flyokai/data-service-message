@@ -2,9 +2,9 @@
 
 namespace Flyokai\DataServiceMessage\Response;
 
-class AccessGranted implements \Wtsergo\AmpChannelDispatcher\Response
+class AccessGranted implements \Flyokai\AmpChannelDispatcher\Response
 {
-    use \Wtsergo\AmpChannelDispatcher\Helper\ResponseTrait;
+    use \Flyokai\AmpChannelDispatcher\Helper\ResponseTrait;
 
     public function __construct(
         public readonly int $requestId,

@@ -7,6 +7,6 @@ See [AGENTS.md](AGENTS.md) for detailed module knowledge.
 ## Quick Reference
 
 - **Request/Response pairs**: Ping/Pong, AccessToken/AccessGranted, EchoIterator, DdlTableDefinition, RunReindex
-- **All implement**: `Wtsergo\AmpChannelDispatcher\{Request,Response}`
+- **All implement**: `Flyokai\AmpChannelDispatcher\{Request,Response}`
 - **Correlation**: Response.requestId matches Request.id
 - **Marker**: `LicWiseRequest` for license-requiring operations

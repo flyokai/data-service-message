@@ -4,7 +4,7 @@ Inter-service DTO definitions for request/response messaging over async channels
 
 ## Key Abstractions
 
-### Request Classes (implement `Wtsergo\AmpChannelDispatcher\Request`)
+### Request Classes (implement `Flyokai\AmpChannelDispatcher\Request`)
 | Class | Purpose | Properties |
 |-------|---------|-----------|
 | `Request\Ping` | Health check | id only |
@@ -13,7 +13,7 @@ Inter-service DTO definitions for request/response messaging over async channels
 | `ServiceRequest\DdlTableDefinition` | Request table schema | `tableNames: array` |
 | `ServiceRequest\RunReindex` | Trigger reindexing | `updateIds: array<int>`, `indexerIds: ?array` |
 
-### Response Classes (implement `Wtsergo\AmpChannelDispatcher\Response`)
+### Response Classes (implement `Flyokai\AmpChannelDispatcher\Response`)
 | Class | Purpose | Properties |
 |-------|---------|-----------|
 | `Response\Pong` | Ping response | `requestId: int` |
