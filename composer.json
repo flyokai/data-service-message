@@ -2,8 +2,8 @@
     "name": "flyokai/data-service-message",
     "description": "Flyokai data-service message common library",
     "require": {
-	    "flyokai/data-mate": "dev-dev@dev",
-        "flyokai/amp-channel-dispatcher": "^1||dev-main"
+        "flyokai/data-mate": "dev-dev@dev",
+        "flyokai/amp-channel-dispatcher": "dev-dev@dev"
     },
     "minimum-stability": "dev",
     "license": [
