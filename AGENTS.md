@@ -1,5 +1,7 @@
 # flyokai/data-service-message
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 Inter-service DTO definitions for request/response messaging over async channels.
 
 ## Key Abstractions
