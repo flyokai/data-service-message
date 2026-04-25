@@ -1,5 +1,7 @@
 # flyokai/data-service-message
 
+> User docs → [`README.md`](README.md) · Agent quick-ref → [`CLAUDE.md`](CLAUDE.md) · Agent deep dive → [`AGENTS.md`](AGENTS.md)
+
 Inter-service DTO definitions for request/response messaging over async channels.
 
 ## Key Abstractions
@@ -46,4 +48,4 @@ Client Code → ServiceData\Request\* → AmpChannelDispatcher → Data-Service 
 
 ## Dependencies
 - `flyokai/data-mate` (DTO infrastructure)
-- `wtsergo/amp-channel-dispatcher` (async messaging)
+- `flyokai/amp-channel-dispatcher` (async messaging)
